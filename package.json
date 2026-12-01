@@ -11,7 +11,13 @@
   "test:db": "playwright test tests/db",
   "typecheck": "tsc --noEmit",
   "lint": "eslint .",
-  "verify": "npm run typecheck && npm run lint"
+  "verify": "npm run typecheck && npm run lint",
+  "test:sanity": "playwright test --grep @sanity",
+  "test:regression": "playwright test --grep @regression",
+  "test:e2e": "playwright test --grep @e2e",
+  "test:datadriven": "playwright test --grep @datadriven",
+  "test:master:headed": "playwright test --grep @sanity --headed",
+  "test:sanity:debug": "playwright test --grep @sanity --debug"
 },
   "keywords": [],
   "author": "",
